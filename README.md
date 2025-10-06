@@ -33,7 +33,7 @@ I specialize in **solution design**, **RFP response**, and **partner enablement*
 
 | Category              | Skills |
 |-----------------------|--------|
-| **Networking**        | Cisco Routers (ISR), Switches (2k,3k,4k), Access Points |
+| **Networking**        | Cisco Routers (ISR), Switches (1k,2k,3k,9k), Access Points, Meraki portfolio|
 | **Security**          | ASA, FTD, VPN, Umbrella, FortiGate, SonicWall, Sophos |
 | **Collaboration**     | Cisco UC & Webex Portfolio |
 | **Protocols**         | TCP/IP, ICMP, OSI Model |
